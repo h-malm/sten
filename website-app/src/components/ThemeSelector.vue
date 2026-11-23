@@ -1,7 +1,7 @@
 <template>
     <div :class="`theme-${selectedTheme}`">
         <div class="theme-menu">
-            <button class="nav-item button-border3">
+            <button class="nav-item button-border3-hover">
                 Themes
             </button>
             <div class="theme-dropdown ">
@@ -19,6 +19,7 @@ const themes = [
     { name: 'OG', themeClass: 'og' },
     { name: 'Ween', themeClass: 'ween' },
     { name: 'Text', themeClass: 'linemode' },
+    { name: '´Tis the season', themeClass: 'christmas' },
 ];
 
 function selectedTheme( theme: string ) {

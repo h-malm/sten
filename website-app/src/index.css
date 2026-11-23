@@ -7,7 +7,6 @@
   --secondary-color: rgb(227, 226, 226);
 
   --primary-background: black;
-  --secondary-background: rgb(199, 199, 199);
   --body-primary: #383838;
 
   --texture-primary: rgba(0, 0, 0, 0.842);
@@ -15,25 +14,29 @@
 
   --calendar-color: #0c0c0c;
   --calendar-background: #c3bcbc;
-
-  --nav-button-background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(36, 36, 36, 1) 50%, rgba(0, 0, 0, 1) 100%);
-  --nav-button-hover-background: linear-gradient(180deg, rgb(55, 6, 17) 0%, rgb(88, 26, 46) 42%, rgb(55, 6, 14) 100%);
+  --calendar-current-color: white;
 
   --dotted-border: 1px dashed var(--primary-color);
   --dotted-border-secondary: 1px dashed var(--primary-background);
   --display-image: flex;
   --rotate-text-plus40: rotate(40deg);
   --rotate-text-minus40: rotate(-40deg);
+
+  --stopwatch-background: rgb(91, 91, 91);
+  --stopwatch-color: white;
+
+  --musicplayer-background: rgb(199, 199, 199);
+
+  --bio-color: white;
 }
 
 .theme-ween {
   --first-background: #070707;
 
-  --primary-color: #f5e7df;
+  --primary-color: #231106;
   --secondary-color: rgb(227, 226, 226);
 
   --primary-background: #030303;
-  --secondary-background: #b95402;
   --body-primary: #b16756;
 
   --texture-primary: rgba(29, 17, 9, 0.863);
@@ -41,15 +44,20 @@
 
   --calendar-color: #f3efee;
   --calendar-background: #6f1d0d;
-
-  --nav-button-background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(36, 36, 36, 1) 50%, rgba(0, 0, 0, 1) 100%);
-  --nav-button-hover-background: linear-gradient(180deg, rgb(55, 6, 17) 0%, rgb(88, 26, 46) 42%, rgb(55, 6, 14) 100%);
+  --calendar-current-color: white;
 
   --dotted-border: 1px dashed var(--primary-color);
   --dotted-border-secondary: 1px dashed var(--primary-background);
   --display-image: flex;
   --rotate-text-plus40: rotate(40deg);
   --rotate-text-minus40: rotate(-40deg);
+
+  --stopwatch-background: rgb(33, 41, 28);
+  --stopwatch-color: white;
+
+  --musicplayer-background: #b95402;
+
+  --bio-color: white;
 }
 
 .theme-linemode {
@@ -59,7 +67,6 @@
   --secondary-color: rgb(80, 236, 18);
 
   --primary-background: #030303;
-  --secondary-background: #0b0b0b;
   --body-primary: #131312;
 
   --texture-primary: rgb(10, 10, 10);
@@ -67,19 +74,58 @@
 
   --calendar-color: #f3efee;
   --calendar-background: #131212;
-
-  --nav-button-background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(36, 36, 36, 1) 50%, rgba(0, 0, 0, 1) 100%);
-  --nav-button-hover-background: linear-gradient(180deg, rgb(55, 6, 17) 0%, rgb(88, 26, 46) 42%, rgb(55, 6, 14) 100%);
+  --calendar-current-color: white;
 
   --dotted-border: 1px solid var(--primary-color);
   --dotted-border-secondary: 1px solid var(--primary-background);
   --display-image: none;
   --rotate-text-plus40: rotate(0deg);
   --rotate-text-minus40: rotate(0deg);
+
+  --stopwatch-background: rgb(0, 0, 0);
+  --stopwatch-color: white;
+
+  --musicplayer-background: #0b0b0b;
+
+  --bio-color: white;
+}
+
+.theme-christmas {
+  --first-background: linear-gradient(to right, rgb(35, 4, 4), rgb(80, 28, 24), rgb(38, 11, 11));
+
+  --primary-color: #c1890f;
+  --secondary-color: rgb(235, 222, 148);
+
+  --primary-background: #5e0d08;
+  --body-primary: #ffffff;
+
+  --texture-primary: rgba(45, 6, 6, 0.911);
+  --texture-secondary: rgba(53, 22, 7, 0.913);
+
+  --calendar-color: #ffffff;
+  --calendar-background: linear-gradient(to right, rgb(87, 70, 22), rgb(199, 167, 20), rgb(77, 59, 8));
+  --calendar-current-color: rgb(226, 173, 37);
+
+  --dotted-border: 1px dashed var(--primary-color);
+  --dotted-border-secondary: 1px dashed var(--primary-color);
+  --display-image: flex;
+  --rotate-text-plus40: rotate(40deg);
+  --rotate-text-minus40: rotate(-40deg);
+
+  --stopwatch-background: linear-gradient(to right, rgb(35, 4, 4), rgb(80, 28, 24), rgb(38, 11, 11));
+  --stopwatch-color: rgb(216, 130, 130);
+
+  --musicplayer-background: linear-gradient(to right, rgb(87, 70, 22), rgb(199, 167, 20), rgb(77, 59, 8));
+
+  --bio-color: rgb(206, 202, 115);
 }
 
 img {
   display: var(--display-image);
+}
+
+.top-banner {
+  width: 100%;
 }
 
 .theme-menu {
@@ -88,6 +134,13 @@ img {
   font-size: .7rem;
   right: 1rem;
   top: 1rem;
+  color: black;
+
+  .nav-item {
+    background-image: url(./assets/UI-components/button-borders-hover3.png);
+    background-size: cover;
+    color: black;
+  }
 }
 
 .theme-dropdown {
@@ -114,7 +167,7 @@ img {
 .theme-item:hover {
   background-image: url(./assets/UI-components/button-borders-hover3.png);
   background-size: cover;
-  color: var(--primary-background);
+  color: var(--primary-color);
 }
 
 /**fonts**/
@@ -217,19 +270,24 @@ img {
 }
 
 #calendar {
-  background-color: var(--calendar-background);
+  background: var(--calendar-background);
   color: var(--calendar-color);
 }
 
 #stopwatch {
   height: 14rem;
-
+  color: var(--stopwatch-color);
+  background: var(--stopwatch-background);
 }
 
 #musicplayer {
   color: var(--primary-background);
   padding: .5rem;
-  background-color: var(--secondary-background);
+  background: var(--musicplayer-background);
+}
+
+.music-header {
+  color: var(--secondary-color);
 }
 
 #interests {
@@ -246,6 +304,7 @@ img {
   font-family: "Kranky", serif;
   font-size: .8rem;
   position: relative;
+  color: var(--bio-color);
 }
 
 .oldman {
@@ -312,11 +371,11 @@ h3,
 }
 
 body {
-  background: repeating-linear-gradient(0deg,
+  background: repeating-linear-gradient(90deg,
       var(--texture-primary) 0px,
       var(--texture-primary) 5px,
       var(--texture-secondary) 5px,
-      var(--texture-secondary) 11px),
+      var(--texture-secondary) 50px),
     url(./assets/UI-components/texture.png);
   width: auto;
   height: auto;
@@ -333,7 +392,7 @@ nav {
 
 .homepage {
   min-height: 100vh;
-  background-color: var(--first-background);
+  background: var(--first-background);
 }
 
 .button-border1 {
@@ -360,7 +419,7 @@ nav {
 .button-border1:hover,
 .button-border2:hover,
 .button-border3:hover {
-  color: var(--secondary-backgrounds);
+  color: var(--primary-color);
 }
 
 .button-border1:hover {
@@ -424,7 +483,7 @@ nav {
 .craft-item:hover {
   background-image: url(./assets/UI-components/button-borders-hover3.png);
   background-size: cover;
-  color: var(--primary-background);
+  color: var(--primary-color);
 }
 
 .panorama {
@@ -444,6 +503,8 @@ nav {
 .page-header {
   text-align: left;
   line-height: 2.7rem;
+  color: var(--secondary-color);
+
 }
 
 .overlay {
@@ -460,7 +521,7 @@ nav {
   z-index: 5;
   max-height: 2rem;
   position: absolute;
-  top: 51rem;
+  top: 51.5rem;
 }
 
 .start-button:hover,
@@ -553,7 +614,7 @@ nav {
 }
 
 .current-date {
-  color: var(--primary-color);
+  color: var(--calendar-current-color);
   background: var(--primary-background);
   border-radius: 2rem;
 }

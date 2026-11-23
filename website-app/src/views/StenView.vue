@@ -1,6 +1,6 @@
 <template>
 	<div class="homepage" :class="{ 'overlay-active': isOverlayActive }">
-		<img src="../assets/UI-components/flowers-top.png" />
+		<img class="top-banner" src="../assets/UI-components/flowers-top.png" />
 		<div class="overlay" v-if=" isOverlayActive "></div>
 		<div class="home-nav-container">
 			<div>
@@ -191,7 +191,7 @@
 					</div>
 				</div>
 				<div id="musicplayer">
-					<h3 class="covered-by-your-grace-regular">Lately, Sten's been listening to:</h3>
+					<h3 class="music-header covered-by-your-grace-regular">Lately, Sten's been listening to:</h3>
 					<iframe id="musicframe" width="90%" height="20rem" scrolling="no" frameborder="no"
 						src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2253490541&color=%23000000&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true">
 					</iframe>
