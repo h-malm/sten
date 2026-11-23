@@ -12,7 +12,7 @@
 		</div>
 		<div class="content-container">
 			<div v-for=" ( model, index ) in models " :key="index">
-				<div>
+				<div class="models">
 					<h2>{{ model.header }}</h2>
 					<button class="nav-item button-border1" type="button" @click="showDialog( index )">
 						Show

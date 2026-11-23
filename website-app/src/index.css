@@ -3,7 +3,7 @@
 :root {
   --first-background: #070707;
 
-  --primary-color: rgb(199, 199, 199);
+  --primary-color: rgb(111, 111, 111);
   --secondary-color: rgb(227, 226, 226);
 
   --primary-background: black;
@@ -29,7 +29,7 @@
 .theme-ween {
   --first-background: #070707;
 
-  --primary-color: #ca5310;
+  --primary-color: #f5e7df;
   --secondary-color: rgb(227, 226, 226);
 
   --primary-background: #030303;
@@ -82,16 +82,40 @@ img {
   display: var(--display-image);
 }
 
-.theme-selector {
+.theme-menu {
   position: absolute;
-  top: 1rem;
+  display: inline-block;
+  font-size: .7rem;
   right: 1rem;
+  top: 1rem;
 }
 
-.theme-option {
-  background: black;
+.theme-dropdown {
+  display: none;
+  position: absolute;
+  min-width: 5rem;
+  background: var(--first-background);
+  border: var(--dotted-border);
+  color: var(--secondary-color);
+  z-index: 5;
 }
 
+.theme-menu:hover .theme-dropdown {
+  display: flex;
+  flex-direction: column;
+}
+
+.theme-item {
+  padding: 0.2rem 0.7rem;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.theme-item:hover {
+  background-image: url(./assets/UI-components/button-borders-hover3.png);
+  background-size: cover;
+  color: var(--primary-background);
+}
 
 /**fonts**/
 
@@ -251,13 +275,6 @@ h2 {
 h1,
 h2,
 h3,
-h4 {
-  color: var(--primary-color);
-}
-
-h1,
-h2,
-h3,
 .nav-item,
 .craft-item,
 #calendar {
@@ -334,10 +351,16 @@ nav {
   background-image: url(./assets/UI-components/button-borders3.png);
 }
 
+.button-border1,
+.button-border2,
+.button-border3 {
+  color: var(--secondary-color);
+}
+
 .button-border1:hover,
 .button-border2:hover,
 .button-border3:hover {
-  color: var(--primary-background);
+  color: var(--secondary-backgrounds);
 }
 
 .button-border1:hover {
@@ -682,6 +705,11 @@ canvas {
 .microblog-photo {
   max-width: 15rem;
   margin: auto;
+  padding: 1rem 0rem;
+}
+
+.models h2 {
+  color: var(--secondary-color);
 }
 
 @media only screen and (max-width: 800px) {

@@ -207,7 +207,6 @@
 					<iframe id="musicframe" width="90%" height="20rem" scrolling="no" frameborder="no"
 						src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1436136427&color=%23000000&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true">
 					</iframe>
-
 					<iframe id="musicframe" width="90%" height="20rem" scrolling="no" frameborder="no"
 						src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A705970902&color=%23000000&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true">
 					</iframe>
@@ -248,6 +247,7 @@ import oldMan1 from '/src/assets/UI-components/lightson.gif';
 import oldMan2 from '/src/assets/UI-components/lightsoff.gif';
 import Stopwatch from '../components/Stopwatch.vue';
 import { ref } from 'vue';
+import ThemeSelector from '@/components/ThemeSelector.vue';
 
 const activeImage = ref( image1 );
 const oldManActiveImage = ref( oldMan1 )

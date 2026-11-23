@@ -7,9 +7,11 @@
   <link rel="icon" :href="favIcon" type="image/x-icon">
   <main>
     <RouterView />
+    <ThemeSelector />
   </main>
 </template>
 
 <script setup>
+import ThemeSelector from './components/ThemeSelector.vue';
 import favIcon from '/src/assets/images/iconofrock.jpeg'
 </script>
