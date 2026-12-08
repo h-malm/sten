@@ -1,6 +1,6 @@
 <template>
 	<div class="homepage" :class="{ 'overlay-active': isOverlayActive }">
-		<img src="../assets/UI-components/flowers-top.png" />
+		<img class="top-banner" src="../assets/UI-components/flowers-top.png" />
 		<div class="home-nav-container">
 			<div>
 				<img src="/src/assets/images/iconofrock.jpeg" id="website-icon" />
@@ -70,7 +70,7 @@ const showAllPhotos = () => {
 	Object.keys( modules ).forEach( ( key ) => {
 		images.value.push( modules[key].default );
 	} );
-}
+};
 
 // Load all photos of animals
 const showAnimalsCategory = () => {
@@ -82,7 +82,7 @@ const showAnimalsCategory = () => {
 	Object.keys( modules ).forEach( ( key ) => {
 		images.value.push( modules[key].default );
 	} );
-}
+};
 
 // Load all photos of scenery
 const showSceneryCategory = () => {
@@ -95,7 +95,7 @@ const showSceneryCategory = () => {
 	Object.keys( modules ).forEach( ( key ) => {
 		images.value.push( modules[key].default );
 	} );
-}
+};
 
 // Load all photos of motives
 const showMotiveCategory = () => {
@@ -107,5 +107,5 @@ const showMotiveCategory = () => {
 	Object.keys( modules ).forEach( ( key ) => {
 		images.value.push( modules[key].default );
 	} );
-}
+};
 </script>

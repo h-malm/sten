@@ -8,6 +8,7 @@
   <main>
     <RouterView />
     <ThemeSelector />
+    <div class="decorative-gif-top"></div>
   </main>
 </template>
 

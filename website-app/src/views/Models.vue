@@ -1,6 +1,6 @@
 <template>
 	<div class="homepage" :class="{ 'overlay-active': isOverlayActive }">
-		<img src="../assets/UI-components/flowers-top.png" />
+		<img class="top-banner" src="../assets/UI-components/flowers-top.png" />
 		<div class="home-nav-container">
 			<div>
 				<img src="/src/assets/images/iconofrock.jpeg" id="website-icon" />
@@ -35,25 +35,25 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
-import Dialog from 'primevue/dialog'
-import Cactus from '@/components/Cactus.vue'
-import Navbars from '@/components/Navbars.vue'
-import TinyRoom from '@/components/TinyRoom.vue'
-import Peaches from '@/components/Peaches.vue'
+import { ref } from 'vue';
+import Dialog from 'primevue/dialog';
+import Cactus from '@/components/Cactus.vue';
+import Navbars from '@/components/Navbars.vue';
+import TinyRoom from '@/components/TinyRoom.vue';
+import Peaches from '@/components/Peaches.vue';
 
-const visibleIndex = ref( null )
+const visibleIndex = ref( null );
 const models = ref( [
 	{ header: 'Cactus', content: Cactus },
 	{ header: 'Tiny Room', content: TinyRoom },
 	{ header: 'Peaches', content: Peaches },
-] )
+] );
 
 const showDialog = ( index ) => {
-	visibleIndex.value = index
-}
+	visibleIndex.value = index;
+};
 
 const hideDialog = () => {
-	visibleIndex.value = null
-}
+	visibleIndex.value = null;
+};
 </script>

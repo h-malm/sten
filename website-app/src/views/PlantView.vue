@@ -1,6 +1,6 @@
 <template>
 	<div class="homepage" :class="{ 'overlay-active': isOverlayActive }">
-		<img src="../assets/UI-components/flowers-top.png" />
+		<img class="top-banner" src="../assets/UI-components/flowers-top.png" />
 		<div class="home-nav-container">
 			<div>
 				<img src="/src/assets/images/iconofrock.jpeg" id="website-icon" />
@@ -24,26 +24,26 @@
 </template>
 
 <script setup>
-import { marked } from 'marked'
-import { ref } from 'vue'
-import Navbars from '@/components/Navbars.vue'
-import plantsData from '../textfiles/plants.json'
+import { marked } from 'marked';
+import { ref } from 'vue';
+import Navbars from '@/components/Navbars.vue';
+import plantsData from '../textfiles/plants.json';
 
-const stories = ref( plantsData )
+const stories = ref( plantsData );
 const getTextFiles = import.meta.glob( '/src/textfiles/plants/*.md', {
 	query: '?raw',
 	import: 'default',
 	eager: true
-} )
+} );
 
 const formatText = ( textPath ) => {
-	const text = getTextFiles[textPath]
+	const text = getTextFiles[textPath];
 
 	if ( !text ) {
-		console.warn( `Could not find text file: ${textPath}` )
-		return []
+		console.warn( `Could not find text file: ${textPath}` );
+		return [];
 	}
 
-	return marked( text )
-}
+	return marked( text );
+};
 </script>

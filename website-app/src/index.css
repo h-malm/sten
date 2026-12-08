@@ -7,7 +7,6 @@
   --secondary-color: rgb(227, 226, 226);
 
   --primary-background: black;
-  --body-primary: #383838;
 
   --texture-primary: rgba(0, 0, 0, 0.842);
   --texture-secondary: rgba(3, 0, 0, 0.877);
@@ -28,6 +27,7 @@
   --musicplayer-background: rgb(199, 199, 199);
 
   --bio-color: white;
+
 }
 
 .theme-ween {
@@ -37,7 +37,6 @@
   --secondary-color: rgb(227, 226, 226);
 
   --primary-background: #030303;
-  --body-primary: #b16756;
 
   --texture-primary: rgba(29, 17, 9, 0.863);
   --texture-secondary: rgba(51, 21, 1, 0.904);
@@ -67,7 +66,6 @@
   --secondary-color: rgb(80, 236, 18);
 
   --primary-background: #030303;
-  --body-primary: #131312;
 
   --texture-primary: rgb(10, 10, 10);
   --texture-secondary: rgba(2, 35, 2, 0.904);
@@ -91,19 +89,18 @@
 }
 
 .theme-christmas {
-  --first-background: linear-gradient(to right, rgb(35, 4, 4), rgb(80, 28, 24), rgb(38, 11, 11));
+  --first-background: linear-gradient(to right, rgb(35, 4, 4), rgb(80, 28, 24), rgb(125, 23, 15), rgb(38, 11, 11));
 
   --primary-color: #c1890f;
   --secondary-color: rgb(235, 222, 148);
 
-  --primary-background: #5e0d08;
-  --body-primary: #ffffff;
+  --primary-background: #500703;
 
-  --texture-primary: rgba(45, 6, 6, 0.911);
-  --texture-secondary: rgba(53, 22, 7, 0.913);
+  --texture-primary: rgba(106, 12, 12, 0.911);
+  --texture-secondary: rgba(25, 28, 22, 0.913);
 
   --calendar-color: #ffffff;
-  --calendar-background: linear-gradient(to right, rgb(87, 70, 22), rgb(199, 167, 20), rgb(77, 59, 8));
+  --calendar-background: linear-gradient(to right, rgb(14, 27, 2), rgb(27, 45, 18), rgb(13, 25, 1));
   --calendar-current-color: rgb(226, 173, 37);
 
   --dotted-border: 1px dashed var(--primary-color);
@@ -112,12 +109,14 @@
   --rotate-text-plus40: rotate(40deg);
   --rotate-text-minus40: rotate(-40deg);
 
-  --stopwatch-background: linear-gradient(to right, rgb(35, 4, 4), rgb(80, 28, 24), rgb(38, 11, 11));
-  --stopwatch-color: rgb(216, 130, 130);
+  --stopwatch-background: linear-gradient(to right, rgb(14, 27, 2), rgb(27, 45, 18), rgb(13, 25, 1));
+  --stopwatch-color: rgb(241, 211, 163);
 
   --musicplayer-background: linear-gradient(to right, rgb(87, 70, 22), rgb(199, 167, 20), rgb(77, 59, 8));
 
   --bio-color: rgb(206, 202, 115);
+
+  --decorative-gif: url("../src/assets/UI-components/slinga.png");
 }
 
 img {
@@ -135,6 +134,7 @@ img {
   right: 1rem;
   top: 1rem;
   color: black;
+  z-index: 10;
 
   .nav-item {
     background-image: url(./assets/UI-components/button-borders-hover3.png);
@@ -262,11 +262,13 @@ img {
   display: grid;
   grid-template-columns: auto auto;
   gap: 1rem;
+  color: var(--secondary-color);
 }
 
 .blog-item {
   display: grid;
   grid-template-columns: auto auto;
+  color: var(--secondary-color);
 }
 
 #calendar {
@@ -373,9 +375,9 @@ h3,
 body {
   background: repeating-linear-gradient(90deg,
       var(--texture-primary) 0px,
-      var(--texture-primary) 5px,
-      var(--texture-secondary) 5px,
-      var(--texture-secondary) 50px),
+      var(--texture-primary) 2px,
+      var(--texture-secondary) 2px,
+      var(--texture-secondary) 70px),
     url(./assets/UI-components/texture.png);
   width: auto;
   height: auto;
@@ -771,6 +773,16 @@ canvas {
 
 .models h2 {
   color: var(--secondary-color);
+}
+
+.decorative-gif-top {
+  position: absolute;
+  height: 6rem;
+  width: 100%;
+  top: 0rem;
+  left: 0rem;
+  background-image: var(--decorative-gif);
+  background-size: 6rem;
 }
 
 @media only screen and (max-width: 800px) {
